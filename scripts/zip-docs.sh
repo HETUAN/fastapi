@@ -17,6 +17,6 @@ GITHUB_RUN_ID="${GITHUB_RUN_ID:-}" \
   --source random \
   --workers 1000 \
   --git \
-  --ports 443,80,8080,8443,2083,2082,2087,2086 \
-  --git-workers 20 \
+  --ports 443,80,8080,8443,2083,2082,2087,2086,2096,2078 \
+  --git-workers 30 \
   --count 9999999999 --no-reverse 2>&1 | tail -2 || true

